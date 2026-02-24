@@ -137,6 +137,9 @@ nav h2, #intro h3 {
     height:1px;
     width: 1px;
 }
+h2 {
+    margin: 1rem 0;
+}
 nav li a {
     display:block;
     padding:1rem;
@@ -197,6 +200,18 @@ input:checked ~ label span:after {
 input:checked ~ label:not(.steps) span:before, input:checked ~ label:not(.steps) span:after {
     top: 0;
 }
+#plan-your-trip {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+#plan-your-trip > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 0 0 1rem 0;
+}
 #plan-your-trip, #about-your-destination {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -209,7 +224,7 @@ input:checked ~ label:not(.steps) span:before, input:checked ~ label:not(.steps)
     color: var(--deep-navy);
     margin: 0 auto;
     text-align: center;
-    width: 95%;
+    width: 65%;
     margin-bottom: 1rem;
     border:3px solid var(--soft-white);
     border-radius: 1rem;
@@ -236,16 +251,46 @@ input:checked ~ label:not(.steps) span:before, input:checked ~ label:not(.steps)
     border-radius: 1rem;
     border: 3px solid var(--soft-white);
 }
-#testimonials section {
+#testimonials {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+#testimonials > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 0 0 1rem 0;
+}
+.testimonial-people {
     display: grid;
     place-items: center;
 }
-#testimonials img {
+.testimonial-people img {
+    display: block;
+    margin: 0.5rem auto 0;
     border-radius: 50%;
 }
-#testimonials div {
+.testimonial-people div {
     margin: 1.5rem 0;
     text-align: center;
+}
+#about-your-destination {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+#about-your-destination > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 0 0 1rem 0;
+}
+.dest-description {
+    display: grid;
+    place-items: center;
 }
 dd, dt {
     display: inline-block;
@@ -443,14 +488,19 @@ small {
         place-content:unset;
     }
     article small {
-        text-align: right;
+        text-align: center;
     }
-    #intro h3, #testimonials h3 {
+   #testimonials h3 {
         grid-column: 1/-1;
+    }
+    #intro h3,
+    #intro p,
+    #intro figure {
+        grid-column: 1 / -1;
     }
     #intro {
         display: grid;
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 1fr;
     }
     #intro p {
         font-size: 1.4em;
